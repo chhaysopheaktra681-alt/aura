@@ -21,15 +21,6 @@ return Application::configure(basePath: dirname(__DIR__))
         ]);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
-        // Temporary: log a short error for Vercel
-        $exceptions->report(function (\Throwable $e) {
-            error_log('AURA_ERROR: '.get_class($e).': '
-                .substr($e->getMessage(), 0, 300)
-                .' @ '.$e->getFile().':'.$e->getLine());
-
-            return false;
-        });
-
         $exceptions->shouldRenderJsonWhen(
             fn (Request $request) => $request->is('api/*') || $request->expectsJson(),
         );
