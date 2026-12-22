@@ -48,7 +48,7 @@
 
                 <div class="col-lg-6">
                     <div class="position-relative">
-                        <img src="https://images.unsplash.com/photo-1615397349754-cfa2066a298e?auto=format&fit=crop&w=800&q=80" alt="Atelier Bottling" class="img-fluid rounded-4 shadow-lg border border-gold-subtle" style="width: 100%; max-height: 520px; object-fit: cover;">
+                        <img src="{{ asset('assets/images/s_collection.jpg') }}" alt="Atelier Bottling" class="img-fluid rounded-4 shadow-lg border border-gold-subtle" style="width: 100%; max-height: 520px; object-fit: cover;">
                         <div class="p-4 rounded-3 position-absolute bottom-0 end-0 m-4 bg-dark-card border border-gold-subtle shadow-lg" style="max-width: 300px;">
                             <span class="text-gold small fw-bold text-uppercase d-block mb-1">Maison Creed</span>
                             <p class="text-white-50 small mb-0">"Perfume is poetry without words, captured in crystal and released in warmth."</p>
